@@ -10,7 +10,14 @@ I'm Ken!
 
 My [full time work](https://github.com/kenmyers-8451) is private but I mostly work with Python, Spark, Databricks, Terraform, and Github Actions.
 
-Check out some of my other recent personal projects:
+---
+
+Like many people lately I've been using AI to bring some ideas to life:
+
+
+---
+
+Check out some of my less recent personal projects:
 
 - 🤖 [Viral Reddit Posts](https://github.com/ViralRedditPosts) - a project that predicts viral Reddit posts. Included is IaC written in Terraform to set up the project start to finish with AWS.
 - 🐝 [Spelling Bee Trainer](https://github.com/kennethjmyers/SpellingBeeTrainer) - a [chrome extension](https://chromewebstore.google.com/detail/spelling-bee-trainer/cdgcncbhgjfcgmdkiklogjapkbfpbdjc?pli=1) that helps the user learn words they could not think of while playing the NYT Spelling Bee Game.
@@ -20,39 +27,7 @@ Check out some of my other recent personal projects:
   
 ---
 
-<picture>
-  <img src="https://github-readme-stats.vercel.app/api?username=kennethjmyers&show_icons=true&theme=transparent" />
-</picture>
-<picture>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kennethjmyers&show_icons=true&locale=en&layout=compact&hide=Jupyter%20Notebook,HTML,CSS,SCSS,Ruby&theme=transparent" />
-</picture>
-<!-- Themes list https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md -->
 
-<!-- Following is having bugs I reported it to the devs https://github.com/anuraghazra/github-readme-stats/issues/3722
-<picture>
-  <source
-    srcset="https://github-readme-stats.vercel.app/api?username=kennethjmyers&show_icons=true&theme=dark"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api?username=kennethjmyers&show_icons=true"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img src="https://github-readme-stats.vercel.app/api?username=kennethjmyers&show_icons=true" />
-</picture>
-
-<picture>
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kennethjmyers&show_icons=true&locale=en&layout=compact&theme=dark&hide=Jupyter%20Notebook,HTML,CSS,SCSS,Ruby"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kennethjmyers&show_icons=true&locale=en&layout=compact&hide=Jupyter%20Notebook,HTML,CSS,SCSS,Ruby"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kennethjmyers&show_icons=true&locale=en&layout=compact&hide=Jupyter%20Notebook,HTML,CSS,SCSS,Ruby" />
-</picture>
--->
 
 <!--
 **kennethjmyers/kennethjmyers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
