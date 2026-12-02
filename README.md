@@ -13,6 +13,8 @@ My [full time work](https://github.com/kenmyers-8451) is private but I mostly wo
 ---
 
 Like many people lately I've been using AI to bring some ideas to life:
+- [AllTrails GPX Exporter](https://github.com/kennethjmyers/alltrails_export)
+- More to come
 
 
 ---
